@@ -1,0 +1,96 @@
+/* ===== "Get a quote" popup ===== */
+.dialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 20px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+.dialog[open] { display: grid; place-items: center; }
+.dialog::backdrop { background: transparent; }
+
+.veil {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120% 90% at 50% 40%, rgba(12, 32, 78, 0.78) 0%, rgba(4, 12, 32, 0.92) 100%);
+  cursor: pointer;
+}
+
+.card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  width: min(1000px, 100%);
+  max-height: calc(100dvh - 40px);
+  border-radius: 24px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 60px 120px -30px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 255, 255, 0.12);
+  will-change: transform, opacity;
+}
+/* Steel to copper edge, as on the scroll pipe */
+.card::before {
+  content: '';
+  position: absolute;
+  z-index: 3;
+  inset: 0 0 auto;
+  height: 4px;
+  background: linear-gradient(90deg, #a9b3c1, #f6f8fb 22%, #8892a0 45%, #d6835d 72%, #a82018);
+}
+.shine {
+  position: absolute;
+  z-index: 4;
+  top: -20%;
+  bottom: -20%;
+  left: 0;
+  width: 26%;
+  opacity: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.34), transparent);
+  transform: translateX(-120%);
+}
+
+.side { position: relative; overflow: hidden; background: #041b35; color: #fff; }
+.sidePic { position: absolute; inset: 0; }
+.sideImg { object-fit: cover; object-position: center bottom; opacity: 0.6; }
+.sideShade { position: absolute; inset: 0; background: linear-gradient(180deg, #041b35 0%, rgba(4, 27, 53, 0.94) 52%, rgba(4, 27, 53, 0.3) 100%); }
+.sideIn { position: relative; display: flex; flex-direction: column; gap: 18px; padding: 44px 32px; }
+.sideTitle { font-family: var(--font-head); font-weight: 700; font-size: 36px; line-height: 1.06; }
+.rule { display: block; width: 56px; height: 3px; border-radius: 2px; background: var(--red); transform-origin: left center; }
+.sideText { font-size: 15px; color: #d5dfef; }
+.contacts { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.contacts a { display: inline-flex; align-items: center; gap: 12px; min-height: 40px; color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; overflow-wrap: anywhere; transition: color 0.2s; }
+.contacts a:hover { color: var(--red-soft); }
+.contacts svg { flex: 0 0 auto; color: var(--red-soft); }
+
+.main { position: relative; display: flex; flex-direction: column; gap: 18px; padding: 34px 36px 26px; overflow-y: auto; overscroll-behavior: contain; min-height: 0; max-height: calc(100dvh - 40px); }
+.head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+.title { font-family: var(--font-head); font-weight: 700; font-size: 44px; line-height: 1; letter-spacing: -0.01em; color: var(--navy-deep); }
+.title span { color: var(--red); }
+.sub { margin-top: 6px; font-size: 15px; color: var(--muted); }
+.close { flex: 0 0 auto; }
+.fine { font-size: 12.5px; color: var(--muted); }
+
+/* Phones: a sheet from below */
+@media (max-width: 720px) {
+  .dialog { padding: 0; }
+  .dialog[open] { place-items: end stretch; }
+  .card { display: block; width: 100%; max-height: calc(100dvh - 28px); border-radius: 24px 24px 0 0; }
+  .side { display: none; }
+  .main { max-height: calc(100dvh - 28px); padding: 26px 20px calc(22px + env(safe-area-inset-bottom)); }
+  .title { font-size: 38px; }
+}
+/* Low laptop screens */
+@media (min-width: 721px) and (max-height: 760px) {
+  .main { gap: 12px; padding-top: 24px; padding-bottom: 18px; }
+  .title { font-size: 38px; }
+  .main textarea { min-height: 72px; }
+}

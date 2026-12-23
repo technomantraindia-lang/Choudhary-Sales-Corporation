@@ -1,0 +1,6 @@
+# Replace example.com with your real domain. Point the domain's DNS "A" record to your server first.
+# Caddy then gets a free HTTPS certificate by itself and renews it.
+example.com, www.example.com {
+	encode gzip zstd
+	reverse_proxy app:3000
+}

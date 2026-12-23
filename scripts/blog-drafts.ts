@@ -1,0 +1,65 @@
+// Short first drafts. They are saved as DRAFT. The owner reviews, edits and publishes them in the admin.
+import { h, p, ul } from '../src/lib/lexical'
+
+export const BLOG_BODIES: Record<string, Record<string, unknown>[]> = {
+  '6061-or-6082-which-grade-suits-your-job': [
+    p('Both 6061 and 6082 belong to the same family of aluminium–magnesium–silicon alloys. Both can be heat treated, machined and welded, so the choice usually comes down to what the finished part has to do.'),
+    h('h2', 'Where 6061 fits'),
+    p('6061 is a versatile structural grade. It is weldable, machines well and resists corrosion, which is why it is common for fixtures, frames and machine parts.'),
+    h('h2', 'Where 6082 fits'),
+    p('6082 is one of the stronger grades in the 6000 series and is popular for structures and machined parts that carry load.'),
+    h('h2', 'How to decide'),
+    ul(['Tell us what the part does: structure, machine part, fixture or frame.', 'Tell us the temper you need, for example T6 or T651.', 'Ask for the mill test certificate if your drawing requires specific values.']),
+    p('Not sure? Send us your drawing or description and our team will suggest a grade from what is in stock.'),
+  ],
+  'what-t6-t651-and-h32-tempers-mean': [
+    p('The letters and numbers after an aluminium grade, such as 6061-T651, describe how the metal was treated. They matter as much as the grade itself.'),
+    h('h2', 'T6'),
+    p('T6 means the material was solution heat treated and then artificially aged. It gives high strength in heat-treatable grades such as 6061 and 6082.'),
+    h('h2', 'T651'),
+    p('T651 is T6 plus a stress-relief step by stretching. Stress-relieved plate is often preferred for machining because it is less likely to move as material is removed.'),
+    h('h2', 'H32'),
+    p('The H tempers apply to grades that gain strength by cold working, such as 5052 and 5083. H32 means the material was strain hardened and then stabilised.'),
+    p('When you send an enquiry, always state the grade and the temper together, for example 6061 T651.'),
+  ],
+  'how-to-estimate-the-weight-of-a-metal-plate': [
+    p('You can estimate the weight of a flat plate with three measurements and the density of the metal.'),
+    h('h2', 'The formula'),
+    p('Weight in kg = thickness (mm) × width (mm) × length (mm) × density (g/cm³) ÷ 1,000,000.'),
+    h('h2', 'Worked example'),
+    p('A plate 25 mm thick, 1250 mm wide and 2500 mm long in an alloy of density 2.70 g/cm³ weighs 25 × 1250 × 2500 × 2.70 ÷ 1,000,000, which is about 210.9 kg.'),
+    h('h2', 'Good to know'),
+    ul(['This is the theoretical weight. Real plates vary slightly with thickness tolerance.', 'Different grades have slightly different densities. Our product pages use the density of the grade you select.', 'For several pieces, multiply by the number of pieces.']),
+    p('Our product pages include a weight calculator for plate, sheet, bars and tube.'),
+  ],
+  'ss-304-or-ss-316-how-to-choose': [
+    p('304 and 316 are two of the most commonly requested stainless steel grades. Both resist corrosion well in everyday conditions.'),
+    h('h2', 'SS 304'),
+    p('304 is the general-purpose grade used for tanks, kitchens, panels and many process parts.'),
+    h('h2', 'SS 316'),
+    p('316 contains molybdenum, which improves resistance to chlorides and many chemicals. It is often chosen for marine, chemical and pharmaceutical settings.'),
+    h('h2', 'How to choose'),
+    ul(['Will the part meet salt water, chlorides or strong chemicals? Consider 316.', 'Is it for general indoor or food-contact use? 304 is often enough.', 'Does your specification name a grade? Follow it, and send it with your enquiry.']),
+    p('Tell us the application and quantity and we will confirm what we can supply.'),
+  ],
+  'flange-types-wnrf-sorf-blrf-and-more': [
+    p('Flange codes pack a lot of information into a few letters. Here is what the common ones stand for.'),
+    ul(['WNRF: weld neck, raised face. Welded to the pipe end and used where strength matters.', 'SORF: slip-on, raised face. The pipe slips into the flange and is welded.', 'SOFF: slip-on, flat face.', 'BLRF: blind, raised face. Closes the end of a line.', 'SWRF: socket weld, raised face. For small-bore lines.', 'Lap joint: used with a stub end so the flange can rotate.']),
+    p('When you enquire, give the flange type, size, pressure class or rating, and material grade.'),
+  ],
+  'copper-or-brass-for-your-component': [
+    p('Copper and brass look similar but behave differently.'),
+    h('h2', 'Copper'),
+    p('Copper is chosen when electrical or thermal conductivity matters, for example busbars, earthing and heat transfer parts.'),
+    h('h2', 'Brass'),
+    p('Brass is an alloy of copper and zinc. Free-machining brass bar is popular for fittings and turned parts because it cuts cleanly.'),
+    h('h2', 'Quick guide'),
+    ul(['Carrying current or heat: copper.', 'Turned or machined fittings: brass.', 'Decorative parts: either, depending on the finish you want.']),
+    p('Send us the part drawing and quantity and we will help you pick.'),
+  ],
+  'what-to-send-with-a-metal-enquiry': [
+    p('A complete enquiry gets you a faster and more accurate quote. Please send as many of these details as you can.'),
+    ul(['The metal and the form: for example aluminium plate, stainless steel round bar.', 'The grade, for example 6061 or 304.', 'The temper, for aluminium, for example T651.', 'Size: thickness, width and length, or diameter and length.', 'Quantity, in pieces or kilograms.', 'Where the material should be delivered.', 'Any standard or certificate you need, such as a mill test certificate.']),
+    p('You can send these through the enquiry form, by phone or on WhatsApp.'),
+  ],
+}

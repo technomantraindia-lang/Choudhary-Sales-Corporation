@@ -1,0 +1,1366 @@
+{
+ "company": {
+  "name": "Choudhary Sales Corporation",
+  "shortName": "CSC",
+  "tagline": "Dealers & Stockist",
+  "established": 2010,
+  "city": "Vadodara, Gujarat, India",
+  "founder": "Khetaram Choudhary",
+  "founderPhoto": null,
+  "founderMessage": null,
+  "founderBackground": null,
+  "businessHours": null,
+  "address": "Shop No. 6, Sahajanand Arcade, Nr. Hanuman Chowkdi, G.I.D.C., Makarpura, Vadodara 390010, Gujarat",
+  "email": "choudharysalesbaroda@gmail.com",
+  "phones": [
+   {
+    "person": "Khetaram Choudhary",
+    "phone": "+91 99741 93165",
+    "tel": "+919974193165"
+   },
+   {
+    "person": "Dinesh",
+    "phone": "+91 97127 53644",
+    "tel": "+919712753644"
+   },
+   {
+    "person": "Prem",
+    "phone": "+91 76008 76033",
+    "tel": "+917600876033"
+   }
+  ],
+  "headerPhone": "+91 99741 93165",
+  "whatsapp": "919974193165",
+  "domain": null,
+  "values": [
+   "Quality of goods",
+   "Quick service",
+   "Honesty"
+  ],
+  "serves": [
+   "Manufacturers",
+   "Fabricators",
+   "Engineering companies",
+   "Industrial buyers"
+  ],
+  "industries": [
+   "Aerospace",
+   "Defence",
+   "Shipbuilding",
+   "Automotive",
+   "General engineering",
+   "Oil refineries",
+   "Chemical plants",
+   "Fertiliser plants",
+   "Petrochemicals",
+   "Pharmaceuticals",
+   "Power",
+   "Cement",
+   "Sugar mills",
+   "Textile machinery"
+  ]
+ },
+ "categories": [
+  {
+   "name": "Aluminium",
+   "slug": "aluminium"
+  },
+  {
+   "name": "Stainless Steel",
+   "slug": "stainless-steel"
+  },
+  {
+   "name": "Copper & Brass",
+   "slug": "copper-brass"
+  },
+  {
+   "name": "Mild & Alloy Steel",
+   "slug": "mild-alloy-steel"
+  },
+  {
+   "name": "Other Metals",
+   "slug": "other-metals"
+  }
+ ],
+ "grades": [
+  {
+   "name": "1050",
+   "slug": "1050",
+   "series": "Pure aluminium",
+   "equivalent": null,
+   "description": "99.5% aluminium. Very formable, highly conductive and corrosion resistant.",
+   "uses": "Tanks, reflectors, nameplates",
+   "density_g_cm3": 2.71
+  },
+  {
+   "name": "1100",
+   "slug": "1100",
+   "series": "Pure aluminium",
+   "equivalent": null,
+   "description": "Soft, commercially pure grade that forms and welds easily.",
+   "uses": "Spinning, ducting, fin stock",
+   "density_g_cm3": 2.71
+  },
+  {
+   "name": "2014",
+   "slug": "2014",
+   "series": "Al-Cu",
+   "equivalent": "HE15",
+   "description": "High-strength copper alloy with good machinability. Needs corrosion protection.",
+   "uses": "Aircraft structures, forgings",
+   "density_g_cm3": 2.8
+  },
+  {
+   "name": "2024",
+   "slug": "2024",
+   "series": "Al-Cu-Mg",
+   "equivalent": null,
+   "description": "High strength and fatigue resistance.",
+   "uses": "Aerospace skins, tension members",
+   "density_g_cm3": 2.78
+  },
+  {
+   "name": "5052",
+   "slug": "5052",
+   "series": "Al-Mg",
+   "equivalent": null,
+   "description": "Good formability and corrosion resistance.",
+   "uses": "Fuel tanks, enclosures, marine fittings",
+   "density_g_cm3": 2.68
+  },
+  {
+   "name": "5083",
+   "slug": "5083",
+   "series": "Al-Mg (marine)",
+   "equivalent": null,
+   "description": "Strong, weldable alloy that resists seawater.",
+   "uses": "Shipbuilding, cryogenic vessels",
+   "density_g_cm3": 2.66
+  },
+  {
+   "name": "5754",
+   "slug": "5754",
+   "series": "Al-Mg",
+   "equivalent": null,
+   "description": "Formable, weldable sheet and plate alloy.",
+   "uses": "Vehicle bodies, tread plate",
+   "density_g_cm3": 2.67
+  },
+  {
+   "name": "6061",
+   "slug": "6061",
+   "series": "Al-Mg-Si",
+   "equivalent": "HE20",
+   "description": "Versatile structural grade: weldable, machinable and corrosion resistant.",
+   "uses": "Fixtures, frames, machine parts",
+   "density_g_cm3": 2.7,
+   "composition_percent": {
+    "Magnesium": "0.80 - 1.20",
+    "Silicon": "0.40 - 0.80",
+    "Iron": "max 0.70",
+    "Copper": "0.15 - 0.40",
+    "Chromium": "0.04 - 0.35",
+    "Zinc": "max 0.25",
+    "Manganese": "max 0.15",
+    "Titanium": "max 0.15",
+    "Aluminium": "balance"
+   },
+   "typical_T6_properties": {
+    "tensileStrength": "310 MPa",
+    "yieldStrength": "276 MPa",
+    "elongation": "12%",
+    "brinellHardness": "95 HB",
+    "note": "Typical values for guidance only. The mill test certificate governs each lot."
+   }
+  },
+  {
+   "name": "6063",
+   "slug": "6063",
+   "series": "Al-Mg-Si",
+   "equivalent": "HE9",
+   "description": "Extrusion grade with a smooth finish that anodises well.",
+   "uses": "Architectural sections, tubes",
+   "density_g_cm3": 2.69
+  },
+  {
+   "name": "6082",
+   "slug": "6082",
+   "series": "Al-Mg-Si",
+   "equivalent": "HE30",
+   "description": "Among the strongest 6000-series grades, popular for structures.",
+   "uses": "Structural and machined parts",
+   "density_g_cm3": 2.7
+  },
+  {
+   "name": "6101",
+   "slug": "6101",
+   "series": "Al-Mg-Si",
+   "equivalent": null,
+   "description": "Conductivity grade with useful strength.",
+   "uses": "Busbars, electrical parts",
+   "density_g_cm3": 2.7
+  },
+  {
+   "name": "7075",
+   "slug": "7075",
+   "series": "Al-Zn",
+   "equivalent": null,
+   "description": "Very high strength for demanding parts.",
+   "uses": "Aerospace, tooling, moulds",
+   "density_g_cm3": 2.81
+  },
+  {
+   "name": "HE9",
+   "slug": "he9",
+   "series": "Al-Mg-Si",
+   "equivalent": "6063",
+   "description": "British designation close to 6063. Extrusion grade with a smooth finish that anodises well.",
+   "uses": "Architectural sections, tubes",
+   "density_g_cm3": 2.69
+  },
+  {
+   "name": "HE15",
+   "slug": "he15",
+   "series": "Al-Cu",
+   "equivalent": "2014",
+   "description": "British designation close to 2014. High-strength copper alloy with good machinability. Needs corrosion protection.",
+   "uses": "Aircraft structures, forgings",
+   "density_g_cm3": 2.8
+  },
+  {
+   "name": "HE20",
+   "slug": "he20",
+   "series": "Al-Mg-Si",
+   "equivalent": "6061",
+   "description": "British designation close to 6061. Versatile structural grade: weldable, machinable and corrosion resistant.",
+   "uses": "Fixtures, frames, machine parts",
+   "density_g_cm3": 2.7
+  },
+  {
+   "name": "HE30",
+   "slug": "he30",
+   "series": "Al-Mg-Si",
+   "equivalent": "6082",
+   "description": "British designation close to 6082. Among the strongest 6000-series grades, popular for structures.",
+   "uses": "Structural and machined parts",
+   "density_g_cm3": 2.7
+  },
+  {
+   "name": "DTD 5124",
+   "slug": "dtd-5124",
+   "series": "Al-Zn-Mg-Cu",
+   "equivalent": "7075 type",
+   "description": "Older British aerospace specification with very high strength. Confirm form and availability before ordering.",
+   "uses": "Highly stressed parts",
+   "density_g_cm3": 2.81
+  }
+ ],
+ "products": [
+  {
+   "order": 1,
+   "name": "Aluminium Sheet",
+   "category": "aluminium",
+   "slug": "sheet",
+   "url": "/products/aluminium/sheet",
+   "image": "images/sheet.jpg",
+   "description": "Thin flat stock for panels, enclosures, cladding and formed parts.",
+   "specs": [
+    {
+     "label": "Thickness",
+     "value": "0.5 – 6.35 mm"
+    },
+    {
+     "label": "Width",
+     "value": "500 – 3000 mm"
+    },
+    {
+     "label": "Length",
+     "value": "2500 – 6000 mm"
+    },
+    {
+     "label": "Temper",
+     "value": "H14, H24, H18, T-O, T351, T3, T4, T651, T6, H116, H32, H111"
+    }
+   ],
+   "grades": [
+    "1050",
+    "1100",
+    "2014",
+    "2024",
+    "5052",
+    "5083",
+    "5754",
+    "6061",
+    "6063",
+    "6082",
+    "7075"
+   ],
+   "calculator": {
+    "shape": "plate",
+    "thickness": [
+     0.5,
+     6.35
+    ],
+    "width": [
+     500,
+     3000
+    ],
+    "length": [
+     2500,
+     6000
+    ]
+   }
+  },
+  {
+   "order": 2,
+   "name": "Aluminium Plate",
+   "category": "aluminium",
+   "slug": "plate",
+   "url": "/products/aluminium/plate",
+   "image": "images/plate.jpg",
+   "description": "Heavy flat stock for machining, tooling, mould bases and structures.",
+   "specs": [
+    {
+     "label": "Thickness",
+     "value": "8 – 350 mm"
+    },
+    {
+     "label": "Width",
+     "value": "500 – 3000 mm"
+    },
+    {
+     "label": "Length",
+     "value": "2500 – 6000 mm"
+    },
+    {
+     "label": "Temper",
+     "value": "T6, T651, T351, T3, T4, H111, H116, H32, T-O"
+    }
+   ],
+   "grades": [
+    "2014",
+    "2024",
+    "5052",
+    "5083",
+    "5754",
+    "6061",
+    "6082",
+    "7075",
+    "HE15",
+    "HE20",
+    "HE30",
+    "DTD 5124"
+   ],
+   "calculator": {
+    "shape": "plate",
+    "thickness": [
+     8,
+     350
+    ],
+    "width": [
+     500,
+     3000
+    ],
+    "length": [
+     2500,
+     6000
+    ]
+   }
+  },
+  {
+   "order": 3,
+   "name": "Aluminium Flat Bar",
+   "category": "aluminium",
+   "slug": "flat-bar",
+   "url": "/products/aluminium/flat-bar",
+   "image": "images/flat-bar.jpg",
+   "description": "Rectangular bar for frames, supports, machined parts and busbars.",
+   "specs": [
+    {
+     "label": "Thickness",
+     "value": "6.35 – 203 mm"
+    },
+    {
+     "label": "Width",
+     "value": "20 – 400 mm"
+    },
+    {
+     "label": "Length",
+     "value": "2000 – 6000 mm"
+    },
+    {
+     "label": "Temper",
+     "value": "T6, T651, T351, T3, H111"
+    }
+   ],
+   "grades": [
+    "6063",
+    "6061",
+    "6082",
+    "6101",
+    "7075",
+    "5083",
+    "2014",
+    "2024",
+    "HE9",
+    "HE30",
+    "HE20",
+    "HE15"
+   ],
+   "calculator": {
+    "shape": "plate",
+    "thickness": [
+     6.35,
+     203
+    ],
+    "width": [
+     20,
+     400
+    ],
+    "length": [
+     2000,
+     6000
+    ]
+   }
+  },
+  {
+   "order": 4,
+   "name": "Aluminium Round Bar",
+   "category": "aluminium",
+   "slug": "round-bar",
+   "url": "/products/aluminium/round-bar",
+   "image": "images/round-bar.jpg",
+   "description": "Solid rod for turning, forging blanks, shafts and fasteners.",
+   "specs": [
+    {
+     "label": "Diameter",
+     "value": "6.35 – 350 mm"
+    },
+    {
+     "label": "Length",
+     "value": "2000 – 6000 mm"
+    },
+    {
+     "label": "Temper",
+     "value": "H14, H24, H18, T-O, T351, T3, T4, T651, T6, H111, H112"
+    }
+   ],
+   "grades": [
+    "6063",
+    "6061",
+    "6082",
+    "7075",
+    "5083",
+    "2014",
+    "2024",
+    "HE9",
+    "HE30",
+    "HE20",
+    "HE15"
+   ],
+   "calculator": {
+    "shape": "round",
+    "diameter": [
+     6.35,
+     350
+    ],
+    "length": [
+     2000,
+     6000
+    ]
+   }
+  },
+  {
+   "order": 5,
+   "name": "Aluminium Square Bar",
+   "category": "aluminium",
+   "slug": "square-bar",
+   "url": "/products/aluminium/square-bar",
+   "image": "images/square-bar.jpg",
+   "description": "Solid square section for machined blocks and fabrication.",
+   "specs": [
+    {
+     "label": "Size",
+     "value": "6.35 – 350 mm"
+    },
+    {
+     "label": "Length",
+     "value": "2000 – 6000 mm"
+    },
+    {
+     "label": "Temper",
+     "value": "T6, T651, T351, T3, T4, H111, H112"
+    }
+   ],
+   "grades": [
+    "6063",
+    "6061",
+    "6082",
+    "7075",
+    "5083",
+    "2014",
+    "2024",
+    "HE9",
+    "HE30",
+    "HE20",
+    "HE15"
+   ],
+   "calculator": {
+    "shape": "square",
+    "side": [
+     6.35,
+     350
+    ],
+    "length": [
+     2000,
+     6000
+    ]
+   }
+  },
+  {
+   "order": 6,
+   "name": "Aluminium Hex Bar",
+   "category": "aluminium",
+   "slug": "hex-bar",
+   "url": "/products/aluminium/hex-bar",
+   "image": "images/hex-bar.jpg",
+   "description": "Six-sided bar for nuts, unions and turned fittings.",
+   "specs": [
+    {
+     "label": "Across flats",
+     "value": "19.05 – 60 mm"
+    },
+    {
+     "label": "Length",
+     "value": "2000 – 6000 mm"
+    },
+    {
+     "label": "Temper",
+     "value": "T6, T651, T351, T3, T4, H111, H112"
+    }
+   ],
+   "grades": [
+    "6063",
+    "6061",
+    "6082",
+    "7075",
+    "5083",
+    "2014",
+    "2024",
+    "HE9",
+    "HE30",
+    "HE20",
+    "HE15"
+   ],
+   "calculator": {
+    "shape": "hex",
+    "acrossFlats": [
+     19.05,
+     60
+    ],
+    "length": [
+     2000,
+     6000
+    ]
+   }
+  },
+  {
+   "order": 7,
+   "name": "Aluminium Pipes & Tubes",
+   "category": "aluminium",
+   "slug": "pipes-tubes",
+   "url": "/products/aluminium/pipes-tubes",
+   "image": "images/pipe.jpg",
+   "description": "Round hollow sections for fluid lines, frames and machined sleeves.",
+   "specs": [
+    {
+     "label": "Outer diameter",
+     "value": "20 – 300 mm"
+    },
+    {
+     "label": "Length",
+     "value": "2000 – 6000 mm"
+    },
+    {
+     "label": "Temper",
+     "value": "T6, T651, T351, T3, T4, H111, H112"
+    }
+   ],
+   "grades": [
+    "6063",
+    "6061",
+    "6082",
+    "7075",
+    "5083",
+    "2014",
+    "2024",
+    "HE9",
+    "HE30",
+    "HE20",
+    "HE15"
+   ],
+   "calculator": {
+    "shape": "tube",
+    "outerDiameter": [
+     20,
+     300
+    ],
+    "length": [
+     2000,
+     6000
+    ],
+    "wallThickness": "entered by visitor; no stocked range was given"
+   }
+  },
+  {
+   "order": 8,
+   "name": "Aluminium Coil",
+   "category": "aluminium",
+   "slug": "coil",
+   "url": "/products/aluminium/coil",
+   "image": "images/coil.jpg",
+   "description": "Coiled strip and sheet for press work and roll forming.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 9,
+   "name": "Aluminium Circle",
+   "category": "aluminium",
+   "slug": "circle",
+   "url": "/products/aluminium/circle",
+   "image": null,
+   "description": "Cut discs for utensils, reflectors and spun parts.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 10,
+   "name": "Aluminium Ingot",
+   "category": "aluminium",
+   "slug": "ingot",
+   "url": "/products/aluminium/ingot",
+   "image": null,
+   "description": "Cast ingots for foundry and re-melting work.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 11,
+   "name": "Aluminium Angle",
+   "category": "aluminium",
+   "slug": "angle",
+   "url": "/products/aluminium/angle",
+   "image": "images/angle.jpg",
+   "description": "L-shaped section for edging, supports and frames.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 12,
+   "name": "Aluminium Channel",
+   "category": "aluminium",
+   "slug": "channel",
+   "url": "/products/aluminium/channel",
+   "image": "images/angle.jpg",
+   "description": "U-shaped section for tracks, frames and structures.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 13,
+   "name": "Aluminium Checkered Plate",
+   "category": "aluminium",
+   "slug": "checkered-plate",
+   "url": "/products/aluminium/checkered-plate",
+   "image": null,
+   "description": "Raised-pattern plate for anti-slip floors, steps and vehicle bodies.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 14,
+   "name": "Corrugated & Roofing Sheet",
+   "category": "aluminium",
+   "slug": "corrugated-roofing-sheet",
+   "url": "/products/aluminium/corrugated-roofing-sheet",
+   "image": null,
+   "description": "Profiled sheet for roofing and wall cladding.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 15,
+   "name": "Architectural Sections",
+   "category": "aluminium",
+   "slug": "architectural-sections",
+   "url": "/products/aluminium/architectural-sections",
+   "image": null,
+   "description": "Extruded profiles for doors, windows and interiors.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 16,
+   "name": "SS Sheets & Plates",
+   "category": "stainless-steel",
+   "slug": "sheets-plates",
+   "url": "/products/stainless-steel/sheets-plates",
+   "image": "images/sheet.jpg",
+   "description": "Corrosion-resistant flat stock for tanks, process equipment and panels.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 17,
+   "name": "SS Round Bar",
+   "category": "stainless-steel",
+   "slug": "round-bar",
+   "url": "/products/stainless-steel/round-bar",
+   "image": "images/round-bar.jpg",
+   "description": "Solid rod for shafts, pins and machined components.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 18,
+   "name": "SS Flat Bar",
+   "category": "stainless-steel",
+   "slug": "flat-bar",
+   "url": "/products/stainless-steel/flat-bar",
+   "image": "images/flat-bar.jpg",
+   "description": "Rectangular bar for supports, frames and fabrication.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 19,
+   "name": "SS Hex Bar",
+   "category": "stainless-steel",
+   "slug": "hex-bar",
+   "url": "/products/stainless-steel/hex-bar",
+   "image": "images/hex-bar.jpg",
+   "description": "Hex stock for fittings and fasteners.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 20,
+   "name": "SS Square Bar",
+   "category": "stainless-steel",
+   "slug": "square-bar",
+   "url": "/products/stainless-steel/square-bar",
+   "image": "images/square-bar.jpg",
+   "description": "Square stock for machining and fabrication.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 21,
+   "name": "SS Pipes & Tubes",
+   "category": "stainless-steel",
+   "slug": "pipes-tubes",
+   "url": "/products/stainless-steel/pipes-tubes",
+   "image": "images/ss-tube.jpg",
+   "description": "Pipes and tubes for process, instrumentation and structural lines.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 22,
+   "name": "SS Pipe Fittings",
+   "category": "stainless-steel",
+   "slug": "pipe-fittings",
+   "url": "/products/stainless-steel/pipe-fittings",
+   "image": "images/fittings.jpg",
+   "description": "Butt weld, socket weld and screwed: elbows, tees, reducers, stub ends, caps, unions, crosses.",
+   "specs": [
+    {
+     "label": "Types",
+     "value": "BW, SW, SCRD"
+    },
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 23,
+   "name": "SS Forged Fittings",
+   "category": "stainless-steel",
+   "slug": "forged-fittings",
+   "url": "/products/stainless-steel/forged-fittings",
+   "image": "images/fittings.jpg",
+   "description": "Forged couplings, nipples, plugs, bushes and outlets for higher-pressure lines.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 24,
+   "name": "SS Screwed Fittings",
+   "category": "stainless-steel",
+   "slug": "screwed-fittings",
+   "url": "/products/stainless-steel/screwed-fittings",
+   "image": "images/fittings.jpg",
+   "description": "Threaded elbows, tees, sockets and unions.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 25,
+   "name": "SS IC Fittings",
+   "category": "stainless-steel",
+   "slug": "ic-fittings",
+   "url": "/products/stainless-steel/ic-fittings",
+   "image": "images/fittings.jpg",
+   "description": "Investment-cast threaded fittings for general piping.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 26,
+   "name": "SS Instrument Fittings",
+   "category": "stainless-steel",
+   "slug": "instrument-fittings",
+   "url": "/products/stainless-steel/instrument-fittings",
+   "image": "images/instrument.jpg",
+   "description": "Tube and ferrule fittings for instrumentation lines.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 27,
+   "name": "SS Flanges",
+   "category": "stainless-steel",
+   "slug": "flanges",
+   "url": "/products/stainless-steel/flanges",
+   "image": "images/flange.jpg",
+   "description": "Weld neck, slip-on, blind, socket weld and lap joint flanges.",
+   "specs": [
+    {
+     "label": "Types",
+     "value": "WNRF, SORF, SOFF, BLRF, SWRF, Lap joint"
+    },
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 28,
+   "name": "SS Fasteners",
+   "category": "stainless-steel",
+   "slug": "fasteners",
+   "url": "/products/stainless-steel/fasteners",
+   "image": "images/fastener.jpg",
+   "description": "Nuts, bolts, studs, washers and gaskets.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 29,
+   "name": "SS Forged Valves",
+   "category": "stainless-steel",
+   "slug": "forged-valves",
+   "url": "/products/stainless-steel/forged-valves",
+   "image": "images/valve.jpg",
+   "description": "Valves for process and utility piping.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 30,
+   "name": "SS Channel & Angle",
+   "category": "stainless-steel",
+   "slug": "channel-angle",
+   "url": "/products/stainless-steel/channel-angle",
+   "image": "images/angle.jpg",
+   "description": "Sections for frames, supports and structures.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 31,
+   "name": "Copper Rods & Bars",
+   "category": "copper-brass",
+   "slug": "copper-rods-bars",
+   "url": "/products/copper-brass/copper-rods-bars",
+   "image": "images/copper.jpg",
+   "description": "Round, square and flat copper for electrical and engineering parts.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 32,
+   "name": "Copper Sheets & Plates",
+   "category": "copper-brass",
+   "slug": "copper-sheets-plates",
+   "url": "/products/copper-brass/copper-sheets-plates",
+   "image": "images/copper.jpg",
+   "description": "Flat copper for busbars, earthing and fabricated parts.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 33,
+   "name": "Copper Pipes",
+   "category": "copper-brass",
+   "slug": "copper-pipes",
+   "url": "/products/copper-brass/copper-pipes",
+   "image": null,
+   "description": "Copper tube for heat transfer and fluid lines.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 34,
+   "name": "Brass Rods & Bars",
+   "category": "copper-brass",
+   "slug": "brass-rods-bars",
+   "url": "/products/copper-brass/brass-rods-bars",
+   "image": "images/brass.jpg",
+   "description": "Free-machining bar stock for fittings and turned parts.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 35,
+   "name": "Brass Sheet & Coil",
+   "category": "copper-brass",
+   "slug": "brass-sheet-coil",
+   "url": "/products/copper-brass/brass-sheet-coil",
+   "image": "images/brass-coil.jpg",
+   "description": "Brass flat stock for press work and decorative parts.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 36,
+   "name": "Brass Tubes",
+   "category": "copper-brass",
+   "slug": "brass-tubes",
+   "url": "/products/copper-brass/brass-tubes",
+   "image": "images/brass.jpg",
+   "description": "Round and shaped brass tube.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 37,
+   "name": "EN-Series Mild Steel",
+   "category": "mild-alloy-steel",
+   "slug": "en-series-mild-steel",
+   "url": "/products/mild-alloy-steel/en-series-mild-steel",
+   "image": null,
+   "description": "EN-series steels for general engineering components.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 38,
+   "name": "Alloy Steel",
+   "category": "mild-alloy-steel",
+   "slug": "alloy-steel",
+   "url": "/products/mild-alloy-steel/alloy-steel",
+   "image": null,
+   "description": "Higher-strength steels for stressed parts.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 39,
+   "name": "MS Profile Cutting",
+   "category": "mild-alloy-steel",
+   "slug": "ms-profile-cutting",
+   "url": "/products/mild-alloy-steel/ms-profile-cutting",
+   "image": null,
+   "description": "Mild steel plate cut to your profile or drawing.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "As per drawing"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 40,
+   "name": "Gun Metal",
+   "category": "other-metals",
+   "slug": "gun-metal",
+   "url": "/products/other-metals/gun-metal",
+   "image": null,
+   "description": "Copper-tin-zinc alloy for bushes, bearings and valve parts.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 41,
+   "name": "Tin",
+   "category": "other-metals",
+   "slug": "tin",
+   "url": "/products/other-metals/tin",
+   "image": null,
+   "description": "Tin for soldering, coating and alloying.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 42,
+   "name": "Lead",
+   "category": "other-metals",
+   "slug": "lead",
+   "url": "/products/other-metals/lead",
+   "image": null,
+   "description": "Lead for shielding, weights and chemical plant work.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 43,
+   "name": "Zinc",
+   "category": "other-metals",
+   "slug": "zinc",
+   "url": "/products/other-metals/zinc",
+   "image": null,
+   "description": "Zinc for galvanising, anodes and alloying.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  },
+  {
+   "order": 44,
+   "name": "Wires & Strips",
+   "category": "other-metals",
+   "slug": "wires-strips",
+   "url": "/products/other-metals/wires-strips",
+   "image": null,
+   "description": "Wire and narrow strip in non-ferrous and stainless grades.",
+   "specs": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "grades": [],
+   "calculator": null
+  }
+ ],
+ "plateDetail": {
+  "gallery": [
+   "images/plate.jpg",
+   "images/sheet.jpg",
+   "images/flat-bar.jpg",
+   "images/refinery.jpg"
+  ],
+  "gradeOrder": [
+   "6061",
+   "6082",
+   "2014",
+   "2024",
+   "5052",
+   "5083",
+   "5754",
+   "7075",
+   "HE15",
+   "HE20",
+   "HE30",
+   "DTD 5124"
+  ],
+  "tempers": [
+   "T6",
+   "T651",
+   "T351",
+   "T3",
+   "T4",
+   "H111",
+   "H116",
+   "H32",
+   "T-O"
+  ],
+  "applications": [
+   {
+    "title": "Aerospace and defence",
+    "text": "Structural parts and high-strength machined components.",
+    "image": "images/plate.jpg"
+   },
+   {
+    "title": "Shipbuilding",
+    "text": "Marine grades such as 5083 for hulls and decks.",
+    "image": "images/sheet.jpg"
+   },
+   {
+    "title": "Automotive",
+    "text": "Vehicle bodies, floors and brackets.",
+    "image": "images/flat-bar.jpg"
+   },
+   {
+    "title": "Tooling and moulds",
+    "text": "Mould bases, jigs, fixtures and base plates.",
+    "image": "images/refinery.jpg"
+   }
+  ]
+ },
+ "blogPosts": [
+  {
+   "category": "Aluminium",
+   "title": "6061 or 6082: which grade suits your job?",
+   "slug": "6061-or-6082-which-grade-suits-your-job",
+   "summary": "Strength, finish and weldability compared.",
+   "image": "images/plate.jpg",
+   "status": "draft"
+  },
+  {
+   "category": "Basics",
+   "title": "What T6, T651 and H32 tempers mean",
+   "slug": "what-t6-t651-and-h32-tempers-mean",
+   "summary": "A plain guide to the letters after a grade.",
+   "image": "images/round-bar.jpg",
+   "status": "draft"
+  },
+  {
+   "category": "Calculation",
+   "title": "How to estimate the weight of a metal plate",
+   "slug": "how-to-estimate-the-weight-of-a-metal-plate",
+   "summary": "Length, width, thickness and density.",
+   "image": "images/sheet.jpg",
+   "status": "draft"
+  },
+  {
+   "category": "Stainless Steel",
+   "title": "SS 304 or SS 316: how to choose",
+   "slug": "ss-304-or-ss-316-how-to-choose",
+   "summary": "Where the extra corrosion resistance matters.",
+   "image": "images/ss-tube.jpg",
+   "status": "draft"
+  },
+  {
+   "category": "Fittings",
+   "title": "Flange types: WNRF, SORF, BLRF and more",
+   "slug": "flange-types-wnrf-sorf-blrf-and-more",
+   "summary": "What each code stands for and where it is used.",
+   "image": "images/flange.jpg",
+   "status": "draft"
+  },
+  {
+   "category": "Copper & Brass",
+   "title": "Copper or brass for your component?",
+   "slug": "copper-or-brass-for-your-component",
+   "summary": "Conductivity, strength and machining.",
+   "image": "images/copper.jpg",
+   "status": "draft"
+  },
+  {
+   "category": "Basics",
+   "title": "What to send with a metal enquiry",
+   "slug": "what-to-send-with-a-metal-enquiry",
+   "summary": "Grade, temper, size, quantity and delivery place.",
+   "image": "images/pipe.jpg",
+   "status": "draft"
+  }
+ ]
+}

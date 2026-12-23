@@ -1,0 +1,36 @@
+# Start everything with:  docker compose up -d --build
+# 1. Copy .env.example to .env and fill in the values first (see README.md).
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URI: file:/app/data/csc.db
+      MEDIA_DIR: /app/media
+    volumes:
+      - csc-data:/app/data       # the database
+      - csc-media:/app/media     # uploaded pictures
+      - ./backups:/app/backups   # daily backups appear here on the server
+    expose:
+      - "3000"
+
+  # Web server that gets and renews the HTTPS certificate by itself. See deploy/Caddyfile.
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on:
+      - app
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  csc-data:
+  csc-media:
+  caddy-data:
+  caddy-config:

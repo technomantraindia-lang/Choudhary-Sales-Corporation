@@ -1,0 +1,15 @@
+node_modules
+.next
+.env
+.env.*
+!.env.example
+data
+media
+backups
+tests/results
+tests/report
+tmp-shots
+design-ref
+*.log
+html-export
+backup

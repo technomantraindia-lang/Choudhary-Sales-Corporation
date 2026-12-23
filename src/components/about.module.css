@@ -1,0 +1,682 @@
+.page {
+  background: #fff;
+  color: #101828;
+  overflow-x: clip;
+}
+
+/* Shared red uppercase eyebrow with trailing line */
+.eyebrowLine {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #a81010;
+}
+
+.eyebrowRule {
+  display: inline-block;
+  width: 68px;
+  height: 1.5px;
+  background: #a81010;
+  flex: 0 0 68px;
+}
+
+/* ===== 1. Hero Banner ===== */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(100deg, #04162d 0%, #092246 46%, #0c2b59 100%);
+  color: #fff;
+  min-height: 290px;
+  display: flex;
+  align-items: center;
+}
+
+.heroMedia {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.heroImgCoil,
+.heroImgPlate,
+.heroImgRod {
+  position: absolute;
+  object-fit: cover;
+  filter: contrast(1.06) brightness(0.9);
+}
+
+.heroImgCoil {
+  right: 12%;
+  top: -8%;
+  width: 34%;
+  height: 112%;
+  opacity: 0.72;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 32%, #000 80%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 32%, #000 80%, transparent 100%);
+}
+
+.heroImgPlate {
+  right: 10%;
+  bottom: -14%;
+  width: 32%;
+  height: 62%;
+  opacity: 0.94;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 30%, #000 95%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 30%, #000 95%);
+}
+
+.heroImgRod {
+  right: -2%;
+  bottom: -10%;
+  width: 24%;
+  height: 76%;
+  opacity: 0.95;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 28%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 28%);
+}
+
+.heroScrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #04162d 0%, rgba(4, 22, 45, 0.95) 38%, rgba(7, 27, 56, 0.45) 66%, rgba(7, 27, 56, 0.14) 100%);
+}
+
+.heroInner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding-top: 38px;
+  padding-bottom: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: rgba(213, 224, 245, 0.85);
+}
+
+.breadcrumb a {
+  color: rgba(213, 224, 245, 0.85);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover { color: #fff; text-decoration: underline; }
+.breadcrumb span[aria-current='page'] { color: #fff; font-weight: 600; }
+
+.heroTitleRow {
+  display: flex;
+  align-items: stretch;
+  gap: 18px;
+}
+
+.heroAccentBar {
+  width: 5px;
+  border-radius: 3px;
+  background: #c81e1e;
+  flex: 0 0 5px;
+}
+
+.heroTitle {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 0.98;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.heroSub {
+  font-size: 16px;
+  color: rgba(226, 234, 248, 0.94);
+  margin-top: 2px;
+}
+
+/* ===== 2. WHO WE ARE + Stats Strip ===== */
+.whoSec {
+  background: #fff;
+  padding-top: 40px;
+  padding-bottom: 34px;
+}
+
+.whoGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+  gap: 38px;
+  align-items: center;
+}
+
+.whoPhotoWrap {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+}
+
+.whoPhoto {
+  width: 100%;
+  aspect-ratio: 16 / 7.6;
+  overflow: hidden;
+  clip-path: polygon(0 0, 100% 0, 91% 100%, 0 100%);
+  background: #e7ecf4;
+}
+
+.whoPhoto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.whoSlash {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 10%;
+  background: linear-gradient(to bottom right, transparent 48%, #a81010 49%, #a81010 53%, transparent 54%);
+  pointer-events: none;
+}
+
+.whoCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.whoText {
+  font-size: 15.5px;
+  line-height: 1.62;
+  color: #1f2937;
+}
+
+.whoText strong {
+  color: #061830;
+  font-weight: 800;
+}
+
+.statsBar {
+  margin-top: 32px;
+  padding-top: 22px;
+  border-top: 1px solid #d9e0ec;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+}
+
+.statItem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 6px 16px;
+}
+
+.statItem + .statItem {
+  border-left: 1px solid #d1d8e6;
+}
+
+.statNum {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: clamp(44px, 4.6vw, 58px);
+  line-height: 1;
+  color: #8f0e0e;
+  letter-spacing: -0.01em;
+}
+
+.statLabel {
+  font-size: 14.5px;
+  font-weight: 500;
+  color: #344054;
+}
+
+/* ===== 3. FOUNDER Dark Navy Band ===== */
+.founderSec {
+  position: relative;
+  overflow: hidden;
+  background: #04162d;
+  color: #fff;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+}
+
+.founderMedia {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.founderImgPlate {
+  position: absolute;
+  right: 12%;
+  top: 0;
+  width: 34%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.78;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 32%, #000 85%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 32%, #000 85%, transparent 100%);
+}
+
+.founderImgRod {
+  position: absolute;
+  right: 0;
+  bottom: -14%;
+  width: 26%;
+  height: 92%;
+  object-fit: cover;
+  opacity: 0.88;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 34%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 34%);
+}
+
+.founderScrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #04162d 0%, rgba(4, 22, 45, 0.94) 50%, rgba(4, 22, 45, 0.42) 76%, rgba(4, 22, 45, 0.16) 100%);
+}
+
+.founderInner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 28px 42px;
+}
+
+.founderLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.founderEyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: rgba(213, 224, 245, 0.9);
+}
+
+.founderEyebrowRule {
+  width: 22px;
+  height: 2px;
+  background: #c81e1e;
+}
+
+.founderName {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: clamp(36px, 4.4vw, 56px);
+  line-height: 0.96;
+  text-transform: uppercase;
+  color: #fff;
+  max-width: 8ch;
+}
+
+.founderRole {
+  font-size: 13.5px;
+  color: rgba(213, 224, 245, 0.92);
+  margin-top: 4px;
+}
+
+.founderDivider {
+  width: 1px;
+  height: 98px;
+  background: rgba(255, 255, 255, 0.34);
+  flex: 0 0 1px;
+}
+
+.founderQuote {
+  font-size: 17px;
+  line-height: 1.5;
+  color: rgba(242, 246, 255, 0.96);
+  max-width: 16em;
+}
+
+/* ===== 4. OUR PURPOSE + WHO WE SERVE ===== */
+.purposeSec {
+  background: #fff;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.purposeGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr);
+  gap: 32px 48px;
+  align-items: center;
+}
+
+.purposeLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.purposeTitle {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: clamp(38px, 4.6vw, 58px);
+  line-height: 0.96;
+  text-transform: uppercase;
+  color: #061830;
+  display: flex;
+  flex-direction: column;
+}
+
+.purposeRed {
+  color: #9e1111;
+}
+
+.purposeDivider {
+  width: 1px;
+  height: 196px;
+  background: #a81010;
+  opacity: 0.65;
+}
+
+.serveRight {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.serveList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.serveItem {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #d9e0ec;
+  font-size: 16px;
+  font-weight: 700;
+  color: #101828;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.serveItem:hover {
+  transform: translateX(6px);
+  color: #0d2350;
+}
+
+.serveIco {
+  color: #9e1111;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 28px;
+}
+
+/* ===== 5. OUR FORMULA FOR GOOD BUSINESS (Brushed Silver Band) ===== */
+.formulaSec {
+  background: linear-gradient(125deg, #f3f5f8 0%, #e1e5ec 48%, #f2f4f7 100%);
+  border-top: 1px solid #dce2ec;
+  border-bottom: 1px solid #dce2ec;
+  padding-top: 30px;
+  padding-bottom: 34px;
+}
+
+.formulaInner {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.formulaEyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #9e1111;
+}
+
+.formulaLine {
+  flex: 1 1 auto;
+  height: 1px;
+  background: #b6c0d1;
+}
+
+.formulaGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.formulaItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding-right: 14px;
+}
+
+.formulaItem + .formulaItem {
+  border-left: 1px solid #c9d2e1;
+  padding-left: 26px;
+}
+
+.formulaIco {
+  color: #9e1111;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+
+.formulaText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.formulaText h3 {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 1.1;
+  text-transform: uppercase;
+  color: #061830;
+}
+
+.formulaText p {
+  font-size: 13.5px;
+  line-height: 1.48;
+  color: #344054;
+}
+
+/* ===== 6. SIX METAL FAMILIES. ONE SUPPLIER. (3x2 Photo Grid) ===== */
+.metalsSec {
+  background: #fff;
+  padding-top: 38px;
+  padding-bottom: 42px;
+}
+
+.metalsGrid {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.metalCard {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 7.8;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #0d1d38;
+  text-decoration: none;
+  color: #fff;
+}
+
+.metalImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.7s var(--ease), filter 0.4s ease;
+}
+
+.metalCard:hover .metalImg {
+  transform: scale(1.08);
+  filter: brightness(1.08);
+}
+
+.metalShade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(4, 18, 38, 0.05) 36%, rgba(4, 18, 38, 0.82) 100%);
+}
+
+.metalLabel {
+  position: absolute;
+  left: 16px;
+  bottom: 12px;
+  z-index: 2;
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-style: italic;
+  font-size: clamp(20px, 2.2vw, 28px);
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: #fff;
+  letter-spacing: 0.02em;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+/* ===== 7. Bottom Crimson Red CTA Bar ===== */
+.ctaBar {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(100deg, #9b0c0c 0%, #b31212 62%, #8e0a0a 100%);
+  color: #fff;
+}
+
+.ctaSlash {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 26%;
+  width: 24%;
+  background: rgba(0, 0, 0, 0.14);
+  transform: skewX(-28deg);
+  pointer-events: none;
+}
+
+.ctaBarIn {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 28px;
+  padding-top: 22px;
+  padding-bottom: 22px;
+}
+
+.ctaTitle {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: clamp(22px, 2.8vw, 34px);
+  line-height: 1.08;
+  text-transform: uppercase;
+  color: #fff;
+  letter-spacing: 0.01em;
+}
+
+.ctaBtns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.ctaWhite {
+  min-height: 44px !important;
+  padding: 9px 24px !important;
+  border-radius: 999px !important;
+  background: #fff !important;
+  border: 1.5px solid #fff !important;
+  color: #061830 !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+}
+
+.ctaWhite:hover {
+  background: #f1f5f9 !important;
+  color: #061830 !important;
+}
+
+.ctaNavy {
+  min-height: 44px !important;
+  padding: 9px 24px !important;
+  border-radius: 999px !important;
+  background: #061830 !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.65) !important;
+  color: #fff !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+}
+
+.ctaNavy:hover {
+  background: #0c264b !important;
+  color: #fff !important;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 960px) {
+  .heroImgCoil { display: none; }
+  .heroImgPlate { width: 42%; right: 4%; opacity: 0.48; }
+  .heroImgRod { width: 34%; opacity: 0.55; }
+  .founderImgPlate { display: none; }
+  .founderImgRod { width: 40%; opacity: 0.42; }
+  .whoGrid { grid-template-columns: 1fr; gap: 24px; }
+  .whoPhoto { clip-path: none; border-radius: 10px; }
+  .whoSlash { display: none; }
+  .purposeGrid { grid-template-columns: 1fr; gap: 28px; }
+  .purposeDivider { display: none; }
+  .formulaGrid { grid-template-columns: 1fr; gap: 22px; }
+  .formulaItem + .formulaItem { border-left: 0; padding-left: 0; border-top: 1px solid #c9d2e1; padding-top: 20px; }
+  .metalsGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .founderDivider { display: none; }
+}
+
+@media (max-width: 600px) {
+  .statsBar { grid-template-columns: 1fr; gap: 14px; }
+  .statItem + .statItem { border-left: 0; border-top: 1px solid #d1d8e6; padding-top: 14px; }
+  .metalsGrid { grid-template-columns: 1fr; }
+  .heroImgCoil, .heroImgPlate { display: none; }
+  .heroImgRod { width: 55%; opacity: 0.5; }
+  .ctaBtns { width: 100%; }
+  .ctaWhite, .ctaNavy { flex: 1 1 auto; }
+}

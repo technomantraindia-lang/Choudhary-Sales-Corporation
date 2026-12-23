@@ -1,0 +1,23 @@
+node_modules
+.next
+.env
+.env.local
+data/*.db*
+data/*.sqlite*
+media/*
+!media/.gitkeep
+test-results
+playwright-report
+*.tsbuildinfo
+next-env.d.ts
+backups
+tests/results
+tests/report
+data/test-media
+tmp-shots
+tmp-backup
+
+# Generated: npm run export:html
+html-export
+backup
+tmp-film
