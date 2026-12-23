@@ -1,6 +1,6 @@
 # Test report
 
-## Latest run: 23 December 2026
+## Latest run: 23 December 2026, evening
 
 This part describes the website as it is now. Everything under "Earlier run" below is the history of 21 December, before the redesign; where the two differ, this part counts.
 
@@ -8,31 +8,39 @@ Machine: Windows 10, Node 24.15.0, Chromium (Playwright), production build, test
 
 | Check | Result |
 | --- | --- |
-| Browser tests | **71 passed, 0 failed**. After that run two small phone fixes were made (email on one line, step numbers on the home page). The 7 tests that touch the home page layout and scrolling were run again on the final build and passed; the other 64 were not repeated. |
+| Browser tests | **82 passed, 0 failed**, all on the final build. |
 | Unit tests, typecheck, lint, build | 13 passed; no errors, no warnings |
-| Every button | `05-layout.spec.ts` clicks each visible control on Home, About, Products, Industries, a product page, Blogs and Contact at 390 and 1280 pixels. A click that does not land, a console error or a failed request fails the test. It does not judge what each button does; filters, search, quick view, calculator, menu, forms and the video button have their own tests. |
-| Scroll effects | `08-scroll.spec.ts` scrolls through 9 pages at 390 and 1280 pixels and fails if anything stays hidden. It also checks that a new page starts at the top and that Back works. With reduced motion on, all content shows without animation. |
-| HTML version (`html-export/`) | 52 pages opened from the folder without a server: no errors, no broken pictures, 3592 links and files checked and none missing. Menu, filter, search, quick view, calculator and contact form tried. |
+| Every button | `05-layout.spec.ts` clicks each visible control on Home, About, Products, Industries, a product page, Blogs and Contact at 390 and 1280 pixels. A click that does not land, a console error or a failed request fails the test. It does not judge what each button does; filters, search, quick view, calculator, menu, forms and the quote popup have their own tests. |
+| "Get a quote" popup | `09-quote-popup.spec.ts` (12 tests). On a computer with a real graphics card it ran at about 75 frames a second, with one slower frame (40 ms) at the start. |
+| Scroll effects | `08-scroll.spec.ts` scrolls through 9 pages at 390 and 1280 pixels and fails if anything stays hidden. It also checks that every page opened from the menu starts at the top without a script error, and that Back works. With reduced motion on, all content shows without animation. |
+| Industries section (3D) | Looked at by eye at 1366 pixels with a real graphics card: all four industries appear in order and no script error was raised. Where 3D is not available, normal cards are shown. |
+| Home page film | `07-hero-video.spec.ts` (5 tests): the HD file plays at 1280 pixels, the 4K file at 2560; an uploaded video replaces it; with reduced motion it does not start. The Pause/Play button was removed at the owner's request. |
+| HTML version (`html-export/`) | 52 pages opened from the folder without a server: no errors, no broken pictures, 3589 links and files checked and none missing. Menu, filter, search, quick view, calculator, contact form and quote popup tried. It shows the industries as normal cards, not in 3D. |
 | `npm audit --omit=dev` | 5 moderate, 0 high, 0 critical. The moderate ones are an old `esbuild` inside `drizzle-kit`; there is no fix yet and this project does not run the affected part. |
 
 ### Lighthouse 13.9.1, mobile, local server
 
-| Page | Performance | Accessibility | Best practices | SEO |
+| Page | Performance (each run) | Accessibility | Best practices | SEO |
 | --- | --- | --- | --- | --- |
-| Home | 93 | 100 | 100 | 100 |
-| Products | 95 | 100 | 100 | 100 |
+| Home | 85, 86 | 100 | 100 | 100 |
+| Products | 87, 97, 88 | 100 | 100 | 100 |
 | Aluminium Plate | 96 | 100 | 100 | 100 |
-| About (build just before the last two fixes) | 92 | 100 | 100 | 100 |
-| Contact (build just before the last two fixes) | 95 | 100 | 100 | 100 |
+| About | 92 | 100 | 100 | 100 |
+| Contact | 97 | 100 | 100 | 100 |
 
-The home page moves the most from run to run: 83, 92 and 86 on the build before the last one. These scores come from Lighthouse's estimate of a slow phone. When the phone and network were really slowed down (`--throttling-method=devtools`, one build earlier) the performance scores were lower: 76 to 82, with the main picture visible after 2.7 to 2.9 seconds. Reports: `tests/lighthouse/*-2026-12-23.json`.
+The performance score moves by up to 10 points from run to run. These scores come from Lighthouse's estimate of a slow phone; with the phone and network really slowed down, an earlier build scored 76 to 82. Reports for the first three pages: `tests/lighthouse/*-2026-12-23.json`.
+
+### Fixed during this round
+
+- Leaving the home page on a computer raised a script error (React `removeChild`).
+- After that fix, a new page could open part-way down. It now always starts at the top.
 
 ### Not tested
 
 - Docker, restore, HTTPS and the real domain.
 - Real email sending. `SMTP_*` and `ENQUIRY_TO` are still empty in `.env`.
 - Safari, Firefox and real phones.
-- The home page video is 6.9 MB. It loads after the page, and not for visitors with data saver on, but it still uses mobile data.
+- The home page film is 7.8 MB (HD, also on phones) or 19.8 MB (4K, large sharp screens). It loads after the page, and not for visitors with data saver on, but it still uses mobile data.
 
 ---
 
@@ -65,6 +73,8 @@ How to repeat: `npm run build`, then `npm run test:unit`, then `npm test`.
 Totals of the final run: **40 browser tests passed, 0 failed** and **13 unit tests passed, 0 failed**. (In the full run the crawler first hit its time limit because it now visits 136 pages; its limit was raised and it passed on its own re-run, 2.4 minutes. The other 39 passed in the full run.)
 
 ## Hero video banner (added later)
+
+*(History: the Pause/Play button mentioned here was removed on 23 December.)*
 
 `07-hero-video.spec.ts` (6 tests, all pass): no video element when none is set; a video uploaded through the admin API plays on the home page, is muted, and the file is served with range support; the Pause/Play button works with the keyboard; with reduced motion the video does not start by itself; no horizontal scroll or console errors at 390 and 1280 px; clearing the field brings back the plain hero. The test video was recorded by the browser during the test. **No real video was supplied, so none is shown on the live home page yet.** Real footage in your format (MP4/WebM, 1920 x 1080, under 20 MB) was not tested, and the picture quality of your own video was not judged.
 
