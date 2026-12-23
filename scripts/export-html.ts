@@ -2,6 +2,7 @@
  * Writes the whole website as plain HTML files into html-export/ (npm run export:html).
  * The files open with a double-click and work on any simple web hosting. They are made from the same
  * components as the real website, so run this again after changing the design or the products.
+ * Set EXPORT_URL to the web address the files will get, for example https://www.example.com, so shared links are right.
  * There is no admin panel in it, and the forms open WhatsApp instead of sending an email.
  */
 import fs from 'node:fs'
@@ -38,7 +39,7 @@ async function bundle(entry: string, outfile: string, server: boolean) {
     jsxImportSource: 'csc-jsx',
     loader: { '.module.css': 'local-css', '.css': 'css' },
     external: server ? ['react', 'react-dom', 'react/jsx-runtime'] : [],
-    define: { 'process.env.NODE_ENV': '"production"', 'process.env.SITE_URL': '""' },
+    define: { 'process.env.NODE_ENV': '"production"', 'process.env.SITE_URL': JSON.stringify(process.env.EXPORT_URL || '') },
     alias: {
       'csc-jsx/jsx-runtime': shim('jsx-runtime.ts'),
       'next/link': shim('next-link.tsx'),
@@ -89,6 +90,12 @@ async function main() {
   fs.mkdirSync(path.join(out, 'assets/fonts'), { recursive: true })
   fs.mkdirSync(work, { recursive: true })
   await Promise.all([bundle('client.tsx', path.join(out, 'assets/app.js'), false), bundle('server.tsx', path.join(work, 'server.mjs'), true)])
+
+  // The 3D scene of the industries section (see shims/industry-scene.ts)
+  await esbuild.build({
+    entryPoints: [path.join(root, 'src/components/industryScene.ts')], outfile: path.join(out, 'assets/industry-scene.js'),
+    bundle: true, minify: true, format: 'esm', platform: 'browser', target: 'es2020', legalComments: 'none', logLevel: 'warning',
+  })
 
   const appJs = path.join(out, 'assets/app.js')
   fs.writeFileSync(appJs, (await esbuild.transform(fs.readFileSync(appJs, 'utf8'), { minify: true, target: 'es2020' })).code)

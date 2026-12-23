@@ -18,6 +18,6 @@ tmp-shots
 tmp-backup
 
 # Generated: npm run export:html
-html-export
-backup
-tmp-film
+/html-export
+/backup
+/tmp-film

@@ -196,11 +196,14 @@ Use the real file names from the `backups` folder. The script stops the site, pu
 The folder `html-export` holds the whole website as simple files: every page, every product and all pictures.
 Double-click `index.html` to open it. To put it online, upload **everything inside** the folder to any web hosting.
 
-It looks and moves like the real website, with three differences:
+It looks and moves like the real website, with four differences:
 
 - There is no admin panel. To change something, change it in the real website and run `npm run export:html` again.
 - The enquiry forms have no server behind them. They open WhatsApp with the details filled in, and the visitor presses Send. Nothing is saved or emailed.
 - Only published blog articles are included.
+- Opened by double-click, the industries section on the home page shows four cards. On web hosting it plays the 3D animation.
+
+For web hosting, set the web address first so that shared links are right: `EXPORT_URL=https://www.example.com npm run export:html`.
 
 Do not edit the files in `html-export` by hand: the next export replaces them.
 
